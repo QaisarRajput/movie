@@ -1,5 +1,5 @@
 export const YTS_API_MIRRORS = [
-	"https://yts.gg/api/v2",
+	"https://movies-api.accel.li/api/v2",
 	"https://yts.lt/api/v2",
 ];
 
